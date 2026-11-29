@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 22/22 |
+| 13 | [Advanced Topics](advanced-topics/) | 23/23 |
 
 ## Publishing log
 
@@ -106,6 +106,7 @@ A new guide lands here every day. Progress so far:
 - [x] 78 — [Kubernetes Autoscaling Deep Dive (HPA, VPA, KEDA & Cluster Autoscaler)](advanced-topics/78-kubernetes-autoscaling-deep-dive.md) (+ [hands-on lab](advanced-topics/labs/78-kubernetes-autoscaling-deep-dive-lab.md), [cheat sheet](advanced-topics/cheat-sheets/78-kubernetes-autoscaling-deep-dive-cheatsheet.md))
 - [x] 79 — [Cloud Migration Strategies for DevOps (6 Rs, Strangler Fig & Zero-Downtime Cutover)](advanced-topics/79-cloud-migration-strategies.md) (+ [hands-on lab](advanced-topics/labs/79-cloud-migration-strategies-lab.md), [cheat sheet](advanced-topics/cheat-sheets/79-cloud-migration-strategies-cheatsheet.md))
 - [x] 80 — [Feature Flags & Progressive Experimentation at Scale](advanced-topics/80-feature-flags-progressive-experimentation.md) (+ [hands-on lab](advanced-topics/labs/80-feature-flags-progressive-experimentation-lab.md), [cheat sheet](advanced-topics/cheat-sheets/80-feature-flags-progressive-experimentation-cheatsheet.md))
+- [x] 81 — [DataOps & Operating Data Pipelines at Scale](advanced-topics/81-dataops-operating-data-pipelines.md) (+ [hands-on lab](advanced-topics/labs/81-dataops-operating-data-pipelines-lab.md), [cheat sheet](advanced-topics/cheat-sheets/81-dataops-operating-data-pipelines-cheatsheet.md))
 
 ---
 
