@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 25/25 |
+| 13 | [Advanced Topics](advanced-topics/) | 26/26 |
 
 ## Publishing log
 
@@ -109,6 +109,7 @@ A new guide lands here every day. Progress so far:
 - [x] 81 — [DataOps & Operating Data Pipelines at Scale](advanced-topics/81-dataops-operating-data-pipelines.md) (+ [hands-on lab](advanced-topics/labs/81-dataops-operating-data-pipelines-lab.md), [cheat sheet](advanced-topics/cheat-sheets/81-dataops-operating-data-pipelines-cheatsheet.md))
 - [x] 82 — [Kubernetes Upgrades & Cluster Lifecycle Management](advanced-topics/82-kubernetes-upgrades-cluster-lifecycle.md) (+ [hands-on lab](advanced-topics/labs/82-kubernetes-upgrades-cluster-lifecycle-lab.md), [cheat sheet](advanced-topics/cheat-sheets/82-kubernetes-upgrades-cluster-lifecycle-cheatsheet.md))
 - [x] 83 — [Kubernetes Multi-Tenancy & Resource Governance](advanced-topics/83-kubernetes-multi-tenancy-resource-governance.md) (+ [hands-on lab](advanced-topics/labs/83-kubernetes-multi-tenancy-resource-governance-lab.md), [cheat sheet](advanced-topics/cheat-sheets/83-kubernetes-multi-tenancy-resource-governance-cheatsheet.md))
+- [x] 84 — [Kubernetes Multi-Cluster Management & Fleet Operations](advanced-topics/84-kubernetes-multi-cluster-management-fleet-operations.md) (+ [hands-on lab](advanced-topics/labs/84-kubernetes-multi-cluster-management-fleet-operations-lab.md), [cheat sheet](advanced-topics/cheat-sheets/84-kubernetes-multi-cluster-management-fleet-operations-cheatsheet.md))
 
 ---
 
