@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 28/28 |
+| 13 | [Advanced Topics](advanced-topics/) | 29/29 |
 
 ## Publishing log
 
@@ -112,6 +112,7 @@ A new guide lands here every day. Progress so far:
 - [x] 84 — [Kubernetes Multi-Cluster Management & Fleet Operations](advanced-topics/84-kubernetes-multi-cluster-management-fleet-operations.md) (+ [hands-on lab](advanced-topics/labs/84-kubernetes-multi-cluster-management-fleet-operations-lab.md), [cheat sheet](advanced-topics/cheat-sheets/84-kubernetes-multi-cluster-management-fleet-operations-cheatsheet.md))
 - [x] 85 — [CI/CD at Scale: Pipeline Engineering for Large Teams](advanced-topics/85-cicd-at-scale-pipeline-engineering.md) (+ [hands-on lab](advanced-topics/labs/85-cicd-at-scale-pipeline-engineering-lab.md), [cheat sheet](advanced-topics/cheat-sheets/85-cicd-at-scale-pipeline-engineering-cheatsheet.md))
 - [x] 86 — [MLOps: Deploying & Operating Machine Learning Systems](advanced-topics/86-mlops-deploying-operating-machine-learning-systems.md) (+ [hands-on lab](advanced-topics/labs/86-mlops-deploying-operating-machine-learning-systems-lab.md), [cheat sheet](advanced-topics/cheat-sheets/86-mlops-deploying-operating-machine-learning-systems-cheatsheet.md))
+- [x] 87 — [Kubernetes Scheduler Deep Dive](advanced-topics/87-kubernetes-scheduler-deep-dive.md) (+ [hands-on lab](advanced-topics/labs/87-kubernetes-scheduler-deep-dive-lab.md), [cheat sheet](advanced-topics/cheat-sheets/87-kubernetes-scheduler-deep-dive-cheatsheet.md))
 
 ---
 
