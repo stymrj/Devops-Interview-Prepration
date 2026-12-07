@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 29/29 |
+| 13 | [Advanced Topics](advanced-topics/) | 30/30 |
 
 ## Publishing log
 
@@ -113,6 +113,7 @@ A new guide lands here every day. Progress so far:
 - [x] 85 — [CI/CD at Scale: Pipeline Engineering for Large Teams](advanced-topics/85-cicd-at-scale-pipeline-engineering.md) (+ [hands-on lab](advanced-topics/labs/85-cicd-at-scale-pipeline-engineering-lab.md), [cheat sheet](advanced-topics/cheat-sheets/85-cicd-at-scale-pipeline-engineering-cheatsheet.md))
 - [x] 86 — [MLOps: Deploying & Operating Machine Learning Systems](advanced-topics/86-mlops-deploying-operating-machine-learning-systems.md) (+ [hands-on lab](advanced-topics/labs/86-mlops-deploying-operating-machine-learning-systems-lab.md), [cheat sheet](advanced-topics/cheat-sheets/86-mlops-deploying-operating-machine-learning-systems-cheatsheet.md))
 - [x] 87 — [Kubernetes Scheduler Deep Dive](advanced-topics/87-kubernetes-scheduler-deep-dive.md) (+ [hands-on lab](advanced-topics/labs/87-kubernetes-scheduler-deep-dive-lab.md), [cheat sheet](advanced-topics/cheat-sheets/87-kubernetes-scheduler-deep-dive-cheatsheet.md))
+- [x] 88 — [Mobile CI/CD & App Delivery](advanced-topics/88-mobile-cicd-app-delivery.md) (+ [hands-on lab](advanced-topics/labs/88-mobile-cicd-app-delivery-lab.md), [cheat sheet](advanced-topics/cheat-sheets/88-mobile-cicd-app-delivery-cheatsheet.md))
 
 ---
 
