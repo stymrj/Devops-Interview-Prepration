@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 32/32 |
+| 13 | [Advanced Topics](advanced-topics/) | 33/33 |
 
 ## Publishing log
 
@@ -116,6 +116,7 @@ A new guide lands here every day. Progress so far:
 - [x] 88 — [Mobile CI/CD & App Delivery](advanced-topics/88-mobile-cicd-app-delivery.md) (+ [hands-on lab](advanced-topics/labs/88-mobile-cicd-app-delivery-lab.md), [cheat sheet](advanced-topics/cheat-sheets/88-mobile-cicd-app-delivery-cheatsheet.md))
 - [x] 89 — [eBPF & Kernel-Level Observability](advanced-topics/89-ebpf-kernel-level-observability.md) (+ [hands-on lab](advanced-topics/labs/89-ebpf-kernel-level-observability-lab.md), [cheat sheet](advanced-topics/cheat-sheets/89-ebpf-kernel-level-observability-cheatsheet.md))
 - [x] 90 — [Release Engineering at Scale](advanced-topics/90-release-engineering-at-scale.md) (+ [hands-on lab](advanced-topics/labs/90-release-engineering-at-scale-lab.md), [cheat sheet](advanced-topics/cheat-sheets/90-release-engineering-at-scale-cheatsheet.md))
+- [x] 91 — [Compliance as Code & DevOps in Regulated Industries](advanced-topics/91-compliance-as-code-regulated-industries.md) (+ [hands-on lab](advanced-topics/labs/91-compliance-as-code-regulated-industries-lab.md), [cheat sheet](advanced-topics/cheat-sheets/91-compliance-as-code-regulated-industries-cheatsheet.md))
 
 ---
 
