@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 35/35 |
+| 13 | [Advanced Topics](advanced-topics/) | 36/36 |
 
 ## Publishing log
 
@@ -119,6 +119,7 @@ A new guide lands here every day. Progress so far:
 - [x] 91 — [Compliance as Code & DevOps in Regulated Industries](advanced-topics/91-compliance-as-code-regulated-industries.md) (+ [hands-on lab](advanced-topics/labs/91-compliance-as-code-regulated-industries-lab.md), [cheat sheet](advanced-topics/cheat-sheets/91-compliance-as-code-regulated-industries-cheatsheet.md))
 - [x] 92 — [Zero-Downtime Database Migrations & Schema Changes](advanced-topics/92-zero-downtime-database-migrations.md) (+ [hands-on lab](advanced-topics/labs/92-zero-downtime-database-migrations-lab.md), [cheat sheet](advanced-topics/cheat-sheets/92-zero-downtime-database-migrations-cheatsheet.md))
 - [x] 93 — [Message Queues & Event-Driven Systems](advanced-topics/93-message-queues-event-driven-systems.md) (+ [hands-on lab](advanced-topics/labs/93-message-queues-event-driven-systems-lab.md), [cheat sheet](advanced-topics/cheat-sheets/93-message-queues-event-driven-systems-cheatsheet.md))
+- [x] 94 — [Caching Strategies & Redis in Production](advanced-topics/94-caching-strategies-redis-production.md) (+ [hands-on lab](advanced-topics/labs/94-caching-strategies-redis-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/94-caching-strategies-redis-production-cheatsheet.md))
 
 ---
 
