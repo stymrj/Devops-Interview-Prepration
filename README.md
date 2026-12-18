@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 39/39 |
+| 13 | [Advanced Topics](advanced-topics/) | 40/40 |
 
 ## Publishing log
 
@@ -123,6 +123,7 @@ A new guide lands here every day. Progress so far:
 - [x] 95 — [API Gateway & Rate Limiting in Production](advanced-topics/95-api-gateway-rate-limiting-production.md) (+ [hands-on lab](advanced-topics/labs/95-api-gateway-rate-limiting-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/95-api-gateway-rate-limiting-production-cheatsheet.md))
 - [x] 96 — [WebSockets & Realtime Systems in Production](advanced-topics/96-websockets-realtime-systems-production.md) (+ [hands-on lab](advanced-topics/labs/96-websockets-realtime-systems-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/96-websockets-realtime-systems-production-cheatsheet.md))
 - [x] 97 — [gRPC & Service-to-Service Communication in Production](advanced-topics/97-grpc-service-communication-production.md) (+ [hands-on lab](advanced-topics/labs/97-grpc-service-communication-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/97-grpc-service-communication-production-cheatsheet.md))
+- [x] 98 — [Contract Testing & Consumer-Driven Contracts in Production](advanced-topics/98-contract-testing-consumer-driven-contracts-production.md) (+ [hands-on lab](advanced-topics/labs/98-contract-testing-consumer-driven-contracts-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/98-contract-testing-consumer-driven-contracts-production-cheatsheet.md))
 
 ---
 
