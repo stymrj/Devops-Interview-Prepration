@@ -20,7 +20,7 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 40/40 |
+| 13 | [Advanced Topics](advanced-topics/) | 41/41 |
 
 ## Publishing log
 
@@ -124,6 +124,7 @@ A new guide lands here every day. Progress so far:
 - [x] 96 — [WebSockets & Realtime Systems in Production](advanced-topics/96-websockets-realtime-systems-production.md) (+ [hands-on lab](advanced-topics/labs/96-websockets-realtime-systems-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/96-websockets-realtime-systems-production-cheatsheet.md))
 - [x] 97 — [gRPC & Service-to-Service Communication in Production](advanced-topics/97-grpc-service-communication-production.md) (+ [hands-on lab](advanced-topics/labs/97-grpc-service-communication-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/97-grpc-service-communication-production-cheatsheet.md))
 - [x] 98 — [Contract Testing & Consumer-Driven Contracts in Production](advanced-topics/98-contract-testing-consumer-driven-contracts-production.md) (+ [hands-on lab](advanced-topics/labs/98-contract-testing-consumer-driven-contracts-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/98-contract-testing-consumer-driven-contracts-production-cheatsheet.md))
+- [x] 99 — [HAProxy & Load Balancing in Production](advanced-topics/99-haproxy-load-balancing-production.md) (+ [hands-on lab](advanced-topics/labs/99-haproxy-load-balancing-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/99-haproxy-load-balancing-production-cheatsheet.md))
 
 ---
 
