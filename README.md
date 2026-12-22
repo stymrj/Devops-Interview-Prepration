@@ -1,10 +1,57 @@
-# DevOps Interview Preparation
+<div align="center">
 
-*Deep-dive Q&A guides for DevOps & SRE interviews — written exactly how you should answer in the room.*
+# 🚀 DevOps Interview Preparation
 
-Every guide follows one format: **question → how to answer it out loud → code/commands → key point**. Practice reading the answers aloud until they sound natural.
+### 101 deep-dive guides · 1,300+ interview questions · 100 hands-on labs · 100 cheat sheets
 
-## Subjects
+**DevOps & SRE interview questions with answers written exactly how you should speak them in the room** — Kubernetes, AWS, Terraform, Docker, CI/CD, Linux, GitOps, Prometheus, system design and production debugging.
+
+[![GitHub stars](https://img.shields.io/github/stars/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=yellow)](https://github.com/stymrj/Devops-Interview-Prepration/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=blue)](https://github.com/stymrj/Devops-Interview-Prepration/forks)
+[![Last commit](https://img.shields.io/github/last-commit/stymrj/Devops-Interview-Prepration?style=for-the-badge&color=green)](https://github.com/stymrj/Devops-Interview-Prepration/commits/main)
+[![Guides](https://img.shields.io/badge/guides-101-orange?style=for-the-badge)](#-full-index--all-101-guides)
+
+**⭐ Star this repo to bookmark it for your interview prep — a new guide is published every day.**
+
+</div>
+
+---
+
+## 🎯 Why this repo?
+
+Most interview prep gives you one-line definitions. Interviews don't work like that — the interviewer asks a follow-up, then a production scenario, then *"what would you do if this breaks at 3 AM?"*
+
+Every guide here is built for that reality:
+
+| | |
+|---|---|
+| 🗣️ **Spoken answers** | Each question has a **"How to Answer"** section — 3–6 conversational sentences you can say out loud, not memorise from a textbook |
+| 💻 **Real commands & code** | Short, practical snippets for every concept — the exact commands you'd run in production |
+| 🧪 **Hands-on lab** | 100 labs with 8–10 exercises each, so you *do* it instead of just reading it |
+| 📋 **Cheat sheet** | One-page revision sheet per topic for the night before your interview |
+| 🔥 **Production scenarios** | Outage triage, incident response, scaling failures, cost blow-ups — the rounds that actually decide offers |
+
+## 🗺️ Start here — pick your path
+
+**🌱 Fresher / 0–1 year** → [Linux Fundamentals](linux-system-admin/01-linux-fundamentals-for-devops.md) → [Git Fundamentals](version-control/07-git-fundamentals-daily-workflow.md) → [Docker Deep Dive](containers/15-docker-deep-dive.md) → [Kubernetes Architecture](kubernetes/20-kubernetes-architecture.md) → [CI/CD Concepts](ci-cd/28-cicd-concepts-pipeline-design.md) → [Terraform Basics](infrastructure-as-code/33-terraform-basics.md) → [AWS Fundamentals & IAM](cloud-aws/38-aws-fundamentals-iam-deep-dive.md)
+
+**⚙️ 1–3 years / switching jobs** → [Troubleshooting Kubernetes](kubernetes/27-troubleshooting-kubernetes.md) → [ArgoCD & GitOps](ci-cd/32-argocd-gitops-principles.md) → [Prometheus & PromQL](monitoring-logging/45-prometheus-promql.md) → [VPC Deep Dive](cloud-aws/40-vpc-subnets-route-tables-nat-security-groups.md) → [DevSecOps](networking-security/50-devsecops.md) → [Live Outage Triage](mock-interviews/57-live-outage-triage-scenarios.md)
+
+**🏆 Senior / SRE / platform roles** → [Service Mesh](advanced-topics/59-service-mesh-deep-dive.md) → [GitOps at Scale](advanced-topics/65-gitops-at-scale.md) → [Kubernetes Scheduler](advanced-topics/87-kubernetes-scheduler-deep-dive.md) → [eBPF Observability](advanced-topics/89-ebpf-kernel-level-observability.md) → [Zero-Downtime DB Migrations](advanced-topics/92-zero-downtime-database-migrations.md) → [DevOps System Design](mock-interviews/58-devops-system-design-round.md)
+
+## ⏱️ 7-day crash plan
+
+| Day | Focus | Guides |
+|---|---|---|
+| 1 | Linux + Git | 01–10 |
+| 2 | Docker + Kubernetes basics | 15–23 |
+| 3 | Kubernetes advanced + Helm | 24–27, 76, 78, 87 |
+| 4 | CI/CD + GitOps | 28–32, 60, 65, 85 |
+| 5 | Terraform + AWS | 33–44, 66 |
+| 6 | Monitoring, security, networking | 45–53, 62, 70, 72 |
+| 7 | Scenarios + system design + behavioural | 54–58, 69, 73 |
+
+## 📚 Subjects
 
 | # | Subject | Guides |
 |---|---------|--------|
@@ -22,7 +69,11 @@ Every guide follows one format: **question → how to answer it out loud → cod
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
 | 13 | [Advanced Topics](advanced-topics/) | 43/43 |
 
-## Publishing log
+
+## 📖 Full index — all 101 guides
+
+<details>
+<summary><b>Click to expand the complete list (guide + lab + cheat sheet for every topic)</b></summary>
 
 A new guide lands here every day. Progress so far:
 
@@ -39,7 +90,7 @@ A new guide lands here every day. Progress so far:
 - [x] 11 — [DevOps & SRE Fundamentals](core-concepts/11-devops-sre-fundamentals.md) (+ [hands-on lab](core-concepts/labs/11-devops-sre-fundamentals-lab.md), [cheat sheet](core-concepts/cheat-sheets/11-devops-sre-fundamentals-cheatsheet.md))
 - [x] 12 — [SLI, SLO, SLA & Error Budgets](core-concepts/12-sli-slo-sla-error-budgets.md) (+ [hands-on lab](core-concepts/labs/12-sli-slo-sla-error-budgets-lab.md), [cheat sheet](core-concepts/cheat-sheets/12-sli-slo-sla-error-budgets-cheatsheet.md))
 - [x] 13 — [DORA Metrics & Platform Engineering](core-concepts/13-dora-metrics-and-platform-engineering.md) (+ [hands-on lab](core-concepts/labs/13-dora-metrics-and-platform-engineering-lab.md), [cheat sheet](core-concepts/cheat-sheets/13-dora-metrics-and-platform-engineering-cheatsheet.md))
-- [x] 14 — [12-Factor App Methodology](core-concepts/14-twelve-factor-app-methodology.md) (+ [hands-on lab](core-concepts/14-twelve-factor-app-methodology-lab.md), [cheat sheet](core-concepts/cheat-sheets/14-twelve-factor-app-methodology-cheatsheet.md))
+- [x] 14 — [12-Factor App Methodology](core-concepts/14-twelve-factor-app-methodology.md) (+ [hands-on lab](core-concepts/labs/14-twelve-factor-app-methodology-lab.md), [cheat sheet](core-concepts/cheat-sheets/14-twelve-factor-app-methodology-cheatsheet.md))
 - [x] 15 — [Docker Deep Dive](containers/15-docker-deep-dive.md) (+ [hands-on lab](containers/labs/15-docker-deep-dive-lab.md), [cheat sheet](containers/cheat-sheets/15-docker-deep-dive-cheatsheet.md))
 - [x] 16 — [Dockerfile Best Practices & Multi-Stage Builds](containers/16-dockerfile-best-practices.md) (+ [hands-on lab](containers/labs/16-dockerfile-best-practices-lab.md), [cheat sheet](containers/cheat-sheets/16-dockerfile-best-practices-cheatsheet.md))
 - [x] 17 — [Docker Networking](containers/17-docker-networking.md) (+ [hands-on lab](containers/labs/17-docker-networking-lab.md), [cheat sheet](containers/cheat-sheets/17-docker-networking-cheatsheet.md))
@@ -128,6 +179,20 @@ A new guide lands here every day. Progress so far:
 - [x] 100 — [Golden Images & Immutable Infrastructure with Packer](advanced-topics/100-golden-images-immutable-infrastructure-packer.md) (+ [hands-on lab](advanced-topics/labs/100-golden-images-immutable-infrastructure-packer-lab.md), [cheat sheet](advanced-topics/cheat-sheets/100-golden-images-immutable-infrastructure-packer-cheatsheet.md))
 - [x] 101 — [Linux Performance Tuning & Kernel Parameters in Production](advanced-topics/101-linux-performance-tuning-kernel-parameters-production.md) (+ [hands-on lab](advanced-topics/labs/101-linux-performance-tuning-kernel-parameters-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/101-linux-performance-tuning-kernel-parameters-production-cheatsheet.md))
 
+</details>
+
 ---
 
-*Built for interview prep, one deep-dive at a time.*
+## 🤝 Contribute
+
+Found a mistake, a missing follow-up question, or a topic that should be here? Open an issue or a pull request — corrections and real interview questions you've faced are especially welcome.
+
+## ⭐ Support
+
+If this repo helps you crack an interview, **give it a star** — it helps other DevOps engineers find it, and it keeps the daily guides coming.
+
+<div align="center">
+
+**Built one deep-dive at a time. New guide every day.** 🚀
+
+</div>
