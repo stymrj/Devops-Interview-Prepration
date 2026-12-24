@@ -2,14 +2,14 @@
 
 # 🚀 DevOps Interview Preparation
 
-### 102 deep-dive guides · 1,300+ interview questions · 101 hands-on labs · 101 cheat sheets
+### 103 deep-dive guides · 1,300+ interview questions · 102 hands-on labs · 102 cheat sheets
 
 **DevOps & SRE interview questions with answers written exactly how you should speak them in the room** — Kubernetes, AWS, Terraform, Docker, CI/CD, Linux, GitOps, Prometheus, system design and production debugging.
 
 [![GitHub stars](https://img.shields.io/github/stars/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=yellow)](https://github.com/stymrj/Devops-Interview-Prepration/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=blue)](https://github.com/stymrj/Devops-Interview-Prepration/forks)
 [![Last commit](https://img.shields.io/github/last-commit/stymrj/Devops-Interview-Prepration?style=for-the-badge&color=green)](https://github.com/stymrj/Devops-Interview-Prepration/commits/main)
-[![Guides](https://img.shields.io/badge/guides-102-orange?style=for-the-badge)](#-full-index--all-102-guides)
+[![Guides](https://img.shields.io/badge/guides-103-orange?style=for-the-badge)](#-full-index--all-103-guides)
 
 **⭐ Star this repo to bookmark it for your interview prep — a new guide is published every day.**
 
@@ -27,7 +27,7 @@ Every guide here is built for that reality:
 |---|---|
 | 🗣️ **Spoken answers** | Each question has a **"How to Answer"** section — 3–6 conversational sentences you can say out loud, not memorise from a textbook |
 | 💻 **Real commands & code** | Short, practical snippets for every concept — the exact commands you'd run in production |
-| 🧪 **Hands-on lab** | 101 labs with 8–10 exercises each, so you *do* it instead of just reading it |
+| 🧪 **Hands-on lab** | 102 labs with 8–10 exercises each, so you *do* it instead of just reading it |
 | 📋 **Cheat sheet** | One-page revision sheet per topic for the night before your interview |
 | 🔥 **Production scenarios** | Outage triage, incident response, scaling failures, cost blow-ups — the rounds that actually decide offers |
 
@@ -67,10 +67,10 @@ Every guide here is built for that reality:
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 44/44 |
+| 13 | [Advanced Topics](advanced-topics/) | 45/45 |
 
 
-## 📖 Full index — all 102 guides
+## 📖 Full index — all 103 guides
 
 <details>
 <summary><b>Click to expand the complete list (guide + lab + cheat sheet for every topic)</b></summary>
@@ -179,6 +179,7 @@ A new guide lands here every day. Progress so far:
 - [x] 100 — [Golden Images & Immutable Infrastructure with Packer](advanced-topics/100-golden-images-immutable-infrastructure-packer.md) (+ [hands-on lab](advanced-topics/labs/100-golden-images-immutable-infrastructure-packer-lab.md), [cheat sheet](advanced-topics/cheat-sheets/100-golden-images-immutable-infrastructure-packer-cheatsheet.md))
 - [x] 101 — [Linux Performance Tuning & Kernel Parameters in Production](advanced-topics/101-linux-performance-tuning-kernel-parameters-production.md) (+ [hands-on lab](advanced-topics/labs/101-linux-performance-tuning-kernel-parameters-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/101-linux-performance-tuning-kernel-parameters-production-cheatsheet.md))
 - [x] 102 — [Certificate & PKI Automation in Production](advanced-topics/102-certificate-pki-automation-production.md) (+ [hands-on lab](advanced-topics/labs/102-certificate-pki-automation-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/102-certificate-pki-automation-production-cheatsheet.md))
+- [x] 103 — [Artifact Management & Binary Repositories in Production](advanced-topics/103-artifact-management-binary-repositories-production.md) (+ [hands-on lab](advanced-topics/labs/103-artifact-management-binary-repositories-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/103-artifact-management-binary-repositories-production-cheatsheet.md))
 
 </details>
 
