@@ -67,7 +67,7 @@ Every guide here is built for that reality:
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 45/45 |
+| 13 | [Advanced Topics](advanced-topics/) | 46/46 |
 
 
 ## 📖 Full index — all 103 guides
@@ -180,6 +180,7 @@ A new guide lands here every day. Progress so far:
 - [x] 101 — [Linux Performance Tuning & Kernel Parameters in Production](advanced-topics/101-linux-performance-tuning-kernel-parameters-production.md) (+ [hands-on lab](advanced-topics/labs/101-linux-performance-tuning-kernel-parameters-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/101-linux-performance-tuning-kernel-parameters-production-cheatsheet.md))
 - [x] 102 — [Certificate & PKI Automation in Production](advanced-topics/102-certificate-pki-automation-production.md) (+ [hands-on lab](advanced-topics/labs/102-certificate-pki-automation-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/102-certificate-pki-automation-production-cheatsheet.md))
 - [x] 103 — [Artifact Management & Binary Repositories in Production](advanced-topics/103-artifact-management-binary-repositories-production.md) (+ [hands-on lab](advanced-topics/labs/103-artifact-management-binary-repositories-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/103-artifact-management-binary-repositories-production-cheatsheet.md))
+- [x] 104 — [Database Connection Pooling & PgBouncer in Production](advanced-topics/104-database-connection-pooling-pgbouncer-production.md) (+ [hands-on lab](advanced-topics/labs/104-database-connection-pooling-pgbouncer-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/104-database-connection-pooling-pgbouncer-production-cheatsheet.md))
 
 </details>
 
