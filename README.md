@@ -2,14 +2,14 @@
 
 # 🚀 DevOps Interview Preparation
 
-### 103 deep-dive guides · 1,300+ interview questions · 102 hands-on labs · 102 cheat sheets
+### 105 deep-dive guides · 1,300+ interview questions · 104 hands-on labs · 104 cheat sheets
 
 **DevOps & SRE interview questions with answers written exactly how you should speak them in the room** — Kubernetes, AWS, Terraform, Docker, CI/CD, Linux, GitOps, Prometheus, system design and production debugging.
 
 [![GitHub stars](https://img.shields.io/github/stars/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=yellow)](https://github.com/stymrj/Devops-Interview-Prepration/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=blue)](https://github.com/stymrj/Devops-Interview-Prepration/forks)
 [![Last commit](https://img.shields.io/github/last-commit/stymrj/Devops-Interview-Prepration?style=for-the-badge&color=green)](https://github.com/stymrj/Devops-Interview-Prepration/commits/main)
-[![Guides](https://img.shields.io/badge/guides-103-orange?style=for-the-badge)](#-full-index--all-103-guides)
+[![Guides](https://img.shields.io/badge/guides-105-orange?style=for-the-badge)](#-full-index--all-105-guides)
 
 **⭐ Star this repo to bookmark it for your interview prep — a new guide is published every day.**
 
@@ -27,7 +27,7 @@ Every guide here is built for that reality:
 |---|---|
 | 🗣️ **Spoken answers** | Each question has a **"How to Answer"** section — 3–6 conversational sentences you can say out loud, not memorise from a textbook |
 | 💻 **Real commands & code** | Short, practical snippets for every concept — the exact commands you'd run in production |
-| 🧪 **Hands-on lab** | 102 labs with 8–10 exercises each, so you *do* it instead of just reading it |
+| 🧪 **Hands-on lab** | 104 labs with 8–10 exercises each, so you *do* it instead of just reading it |
 | 📋 **Cheat sheet** | One-page revision sheet per topic for the night before your interview |
 | 🔥 **Production scenarios** | Outage triage, incident response, scaling failures, cost blow-ups — the rounds that actually decide offers |
 
@@ -67,10 +67,10 @@ Every guide here is built for that reality:
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 46/46 |
+| 13 | [Advanced Topics](advanced-topics/) | 47/47 |
 
 
-## 📖 Full index — all 103 guides
+## 📖 Full index — all 105 guides
 
 <details>
 <summary><b>Click to expand the complete list (guide + lab + cheat sheet for every topic)</b></summary>
@@ -181,6 +181,7 @@ A new guide lands here every day. Progress so far:
 - [x] 102 — [Certificate & PKI Automation in Production](advanced-topics/102-certificate-pki-automation-production.md) (+ [hands-on lab](advanced-topics/labs/102-certificate-pki-automation-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/102-certificate-pki-automation-production-cheatsheet.md))
 - [x] 103 — [Artifact Management & Binary Repositories in Production](advanced-topics/103-artifact-management-binary-repositories-production.md) (+ [hands-on lab](advanced-topics/labs/103-artifact-management-binary-repositories-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/103-artifact-management-binary-repositories-production-cheatsheet.md))
 - [x] 104 — [Database Connection Pooling & PgBouncer in Production](advanced-topics/104-database-connection-pooling-pgbouncer-production.md) (+ [hands-on lab](advanced-topics/labs/104-database-connection-pooling-pgbouncer-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/104-database-connection-pooling-pgbouncer-production-cheatsheet.md))
+- [x] 105 — [etcd Operations in Production](advanced-topics/105-etcd-operations-production.md) (+ [hands-on lab](advanced-topics/labs/105-etcd-operations-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/105-etcd-operations-production-cheatsheet.md))
 
 </details>
 
