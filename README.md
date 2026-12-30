@@ -2,14 +2,14 @@
 
 # 🚀 DevOps Interview Preparation
 
-### 108 deep-dive guides · 1,300+ interview questions · 107 hands-on labs · 107 cheat sheets
+### 109 deep-dive guides · 1,300+ interview questions · 108 hands-on labs · 108 cheat sheets
 
 **DevOps & SRE interview questions with answers written exactly how you should speak them in the room** — Kubernetes, AWS, Terraform, Docker, CI/CD, Linux, GitOps, Prometheus, system design and production debugging.
 
 [![GitHub stars](https://img.shields.io/github/stars/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=yellow)](https://github.com/stymrj/Devops-Interview-Prepration/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/stymrj/Devops-Interview-Prepration?style=for-the-badge&logo=github&color=blue)](https://github.com/stymrj/Devops-Interview-Prepration/forks)
 [![Last commit](https://img.shields.io/github/last-commit/stymrj/Devops-Interview-Prepration?style=for-the-badge&color=green)](https://github.com/stymrj/Devops-Interview-Prepration/commits/main)
-[![Guides](https://img.shields.io/badge/guides-108-orange?style=for-the-badge)](#-full-index--all-108-guides)
+[![Guides](https://img.shields.io/badge/guides-109-orange?style=for-the-badge)](#-full-index--all-109-guides)
 
 **⭐ Star this repo to bookmark it for your interview prep — a new guide is published every day.**
 
@@ -27,7 +27,7 @@ Every guide here is built for that reality:
 |---|---|
 | 🗣️ **Spoken answers** | Each question has a **"How to Answer"** section — 3–6 conversational sentences you can say out loud, not memorise from a textbook |
 | 💻 **Real commands & code** | Short, practical snippets for every concept — the exact commands you'd run in production |
-| 🧪 **Hands-on lab** | 106 labs with 8–10 exercises each, so you *do* it instead of just reading it |
+| 🧪 **Hands-on lab** | 108 labs with 8–10 exercises each, so you *do* it instead of just reading it |
 | 📋 **Cheat sheet** | One-page revision sheet per topic for the night before your interview |
 | 🔥 **Production scenarios** | Outage triage, incident response, scaling failures, cost blow-ups — the rounds that actually decide offers |
 
@@ -67,10 +67,10 @@ Every guide here is built for that reality:
 | 10 | [Networking & Security](networking-security/) | 5/5 |
 | 11 | [Best Practices](best-practices/) | 3/3 |
 | 12 | [Mock Interviews](mock-interviews/) | 2/2 |
-| 13 | [Advanced Topics](advanced-topics/) | 50/50 |
+| 13 | [Advanced Topics](advanced-topics/) | 51/51 |
 
 
-## 📖 Full index — all 108 guides
+## 📖 Full index — all 109 guides
 
 <details>
 <summary><b>Click to expand the complete list (guide + lab + cheat sheet for every topic)</b></summary>
@@ -185,6 +185,7 @@ A new guide lands here every day. Progress so far:
 - [x] 106 — [Build Caching & Monorepo Tooling in Production](advanced-topics/106-build-caching-monorepo-tooling-production.md) (+ [hands-on lab](advanced-topics/labs/106-build-caching-monorepo-tooling-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/106-build-caching-monorepo-tooling-production-cheatsheet.md))
 - [x] 107 — [Time Synchronisation & NTP in Production](advanced-topics/107-time-synchronisation-ntp-production.md) (+ [hands-on lab](advanced-topics/labs/107-time-synchronisation-ntp-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/107-time-synchronisation-ntp-production-cheatsheet.md))
 - [x] 108 — [PostgreSQL Autovacuum, Bloat & Transaction ID Wraparound in Production](advanced-topics/108-postgresql-autovacuum-bloat-wraparound-production.md) (+ [hands-on lab](advanced-topics/labs/108-postgresql-autovacuum-bloat-wraparound-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/108-postgresql-autovacuum-bloat-wraparound-production-cheatsheet.md))
+- [x] 109 — [IPv6 Dual-Stack Networking in Production](advanced-topics/109-ipv6-dual-stack-networking-production.md) (+ [hands-on lab](advanced-topics/labs/109-ipv6-dual-stack-networking-production-lab.md), [cheat sheet](advanced-topics/cheat-sheets/109-ipv6-dual-stack-networking-production-cheatsheet.md))
 
 </details>
 
